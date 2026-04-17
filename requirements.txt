@@ -1,0 +1,18 @@
+# Elasticsearch
+elasticsearch==8.19.0
+elastic-transport==8.17.1
+eland==8.11.1
+
+# NLP / embeddings
+torch==2.2.2
+sentence-transformers==5.1.0
+transformers==4.55.2
+
+# Data processing
+pandas==2.3.1
+pdfplumber==0.11.4
+
+# Utilities
+python-dotenv==1.0.1
+certifi==2025.1.31
+urllib3==2.3.0

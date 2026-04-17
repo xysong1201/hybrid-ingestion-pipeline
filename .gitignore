@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+.env
+
+# Secrets and certificates
+*.pem
+*.key
+*.crt
+
+# Data files
+data/
+sample_data/raw/
+*.pdf
+*.docx
+*.csv
+*.json
+
+# OS / IDE
+.DS_Store
+.vscode/
+.idea/
+
+# Hugging Face / model cache
+.hf_cache/
+
+# Logs
+*.log
